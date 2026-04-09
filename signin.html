@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign In - Sapele Aproko</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* HEADER */
+header {
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #38bdf8;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+header a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* MAIN BOX */
+.container {
+  max-width: 400px;
+  margin: 80px auto;
+  background: #111827;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.container h1 {
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+/* FORM */
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fbbf24;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #38bdf8;
+  background: #1f2937;
+  color: white;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ef4444;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: #dc2626;
+}
+
+/* LINKS */
+.link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link a {
+  color: #38bdf8;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* FORGOT PASSWORD BOX */
+#forgotBox {
+  display: none;
+  margin-top: 20px;
+  padding: 20px;
+  background: #1f2937;
+  border-radius: 10px;
+}
+
+.success {
+  color: #4ade80;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.error {
+  color: #f87171;
+  font-size: 14px;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Sapele Aproko</div>
+  <a href="index.html">Home</a>
+</header>
+
+<div class="container">
+
+  <h1>Sign In</h1>
+
+  <!-- SIGN IN FORM -->
+  <form id="loginForm">
+    <div class="form-group">
+      <label>User ID or Email</label>
+      <input type="text" id="user" required>
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="password" required>
+    </div>
+
+    <button type="submit">Sign In</button>
+
+    <div class="link">
+      <a id="forgotLink">Forgot Password?</a>
+    </div>
+  </form>
+
+  <!-- FORGOT PASSWORD -->
+  <div id="forgotBox">
+    <h3>Password Recovery</h3>
+    <p style="font-size: 14px; color: #cbd5f5;">
+      Enter your email or User ID to reset your password.
+    </p>
+
+    <input type="text" id="recoverInput" placeholder="Enter Email or User ID">
+
+    <button onclick="recoverPassword()">Recover Password</button>
+
+    <div id="recoverMsg"></div>
+  </div>
+
+</div>
+
+<script>
+// Toggle forgot password
+const forgotLink = document.getElementById("forgotLink");
+const forgotBox = document.getElementById("forgotBox");
+
+forgotLink.addEventListener("click", () => {
+  forgotBox.style.display = "block";
+  forgotBox.scrollIntoView({ behavior: "smooth" });
+});
+
+// Fake recovery function (frontend demo)
+function recoverPassword() {
+  const input = document.getElementById("recoverInput").value;
+  const msg = document.getElementById("recoverMsg");
+
+  if (!input) {
+    msg.innerHTML = "<div class='error'>Please enter your email or User ID</div>";
+    return;
+  }
+
+  // Simulated response
+  msg.innerHTML = "<div class='success'>Recovery link sent! (Demo only)</div>";
+}
+
+// Optional: login validation
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  window.location.href = "dashboard.html";
+});
+</script>
+
+</body>
+</html>

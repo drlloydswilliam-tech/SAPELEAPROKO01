@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Join Sapele Aproko</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* HEADER */
+header {
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+header a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* MAIN */
+.main {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.main h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.main p {
+  color: #cbd5f5;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+
+/* PLANS */
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  background: #1f2937;
+  padding: 25px 20px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: left;
+  transition: transform 0.3s, background 0.3s;
+  cursor: pointer;
+}
+
+.plan-card:hover {
+  transform: translateY(-8px);
+  background: #111827;
+}
+
+/* PLAN HEADER */
+.plan-card h3 {
+  color: #38bdf8;
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.plan-card .price {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fbbf24;
+}
+
+/* BENEFITS */
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.plan-card ul li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* BUTTON */
+.plan-card button {
+  padding: 12px 25px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+.plan-card button:hover {
+  background: #0ea5e9;
+}
+
+/* REGISTER FORM */
+#registerForm {
+  display: none;
+  margin: 50px auto 0;
+  background: #111827;
+  padding: 35px 25px;
+  border-radius: 12px;
+  max-width: 400px;
+  text-align: center;
+}
+
+#registerForm h2 {
+  margin-bottom: 25px;
+  color: #38bdf8;
+  font-size: 24px;
+}
+
+#registerForm input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #38bdf8;
+  background: #1f2937;
+  color: white;
+  font-size: 16px;
+}
+
+#registerForm button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 95%;
+  background: #ef4444;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+#registerForm button:hover {
+  background: #dc2626;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+  color: #6b7280;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .plan-card {
+    width: 80%;
+    max-width: 320px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Sapele Aproko</div>
+  <a href="index.html">Home</a>
+</header>
+
+<div class="main">
+  <h1>MEMBERSHIP PLAN</h1>
+  <p>Select a plan that suits you best and register to get your account.</p>
+
+  <div class="plans">
+    <!-- PREMIUM PLAN -->
+    <div class="plan-card" data-plan="Premium User" data-price="$50/month">
+      <h3>Premium User</h3>
+      <div class="price">$50 / month</div>
+      <ul>
+        <li>Full access to all content</li>
+        <li>Exclusive business insights</li>
+        <li>Political news updates</li>
+        <li>Priority customer support</li>
+      </ul>
+      <a href="register.html?plan=Premium%20User&price=$50/month">
+  <button>Register</button>
+</a>
+    </div>
+
+    <!-- SILVER PLAN -->
+    <div class="plan-card" data-plan="Silver User" data-price="$30/month">
+      <h3>Silver User</h3>
+      <div class="price">$30 / month</div>
+      <ul>
+        <li>Access to selected content</li>
+        <li>Weekly news summary</li>
+        <li>Limited insider stories</li>
+      </ul>
+      <a href="register.html?plan=Silver%20User&price=$30/month">
+  <button>Register</button>
+</a>
+
+    </div>
+
+    <!-- DIAMOND PLAN -->
+    <div class="plan-card" data-plan="Diamond User" data-price="$70/month">
+      <h3>Diamond User</h3>
+      <div class="price">$70 / month</div>
+      <ul>
+        <li>VIP access to all stories</li>
+        <li>Exclusive insider updates</li>
+        <li>Monthly Q&A with editors</li>
+        <li>Priority support & alerts</li>
+      </ul>
+      <a href="register.html?plan=Diamond%20User&price=$70/month">
+  <button>Register</button>
+</a>
+    </div>
+ 
+</div>
+
+<footer>
+  © 2026 Sapele Aproko. All rights reserved.
+</footer>
+

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sapele Aproko</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login {
+  background: transparent;
+  border: 1px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.signup {
+  background: #ef4444;
+  color: white;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+
+  background: linear-gradient(135deg, #1e3a8a, #4f46e5);
+}
+
+.hero h1 {
+  font-size: 48px;
+  max-width: 800px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  padding: 14px 30px;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #dc2626;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 20px;
+  background: #111827;
+}
+
+.feature-box {
+  width: 30%;
+  text-align: center;
+}
+
+.feature-box h3 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.feature-box p {
+  color: #9ca3af;
+}
+
+/* PREVIEW FEED */
+.feed-preview {
+  padding: 40px 20px;
+}
+
+.feed-preview h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.posts {
+  max-width: 600px;
+  margin: auto;
+}
+
+.post {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  filter: blur(3px);
+  opacity: 0.7;
+}
+
+.lock-msg {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f87171;
+}
+
+#userCount {
+  font-weight: bold;
+  color: #fbbf24; /* bright yellow/orange */
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #6b7280;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">Sapele Aproko</div>
+  <div class="nav-buttons">
+    <a href="signin.html"><button class="login">Sign In</button></a>
+  <a href="join.html"><button class="signup">Join Now</button></a>
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>We Help You Stay Connected with Premium News, Business Insight & Political Gist</h1>
+  <p>Exclusive Updates, Political Insights, and Real-Time Information — all in one place.</p>
+  <a href="join.html"><button>Get Started</button></a>
+  <!-- Registered Users Counter -->
+  <p style="margin-top: 20px; font-size: 18px; color: #fbbf24;">
+    Registered Users: <span id="userCount">10,001</span>
+  </p>
+</div>
+
+
+<!-- FEATURES -->
+<div class="features">
+ <div class="feature-box">
+  <h3>🏛️ Political News</h3>
+  <p>Stay informed with the latest political updates, policies, and insider developments.</p>
+</div>
+
+  <div class="feature-box">
+    <h3>📰 News Insight</h3>
+    <p>Stay ahead with curated global and local news.</p>
+  </div>
+
+  <div class="feature-box">
+    <h3>🔥 Premium Gist</h3>
+    <p>Exclusive stories and insider information.</p>
+  </div>
+</div>
+
+<!-- FEED PREVIEW -->
+<div class="feed-preview">
+  <h2>Members-Only Content</h2>
+
+  <div class="lock-msg">🔒 Join to unlock full access</div>
+
+ 
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 Sapele Aproko. All rights reserved.
+</div>
+
+</body>
+</html>
